@@ -1,0 +1,1257 @@
+:root {
+    --brand-orange: #f97316;       /* Основний оранжевий акцент */
+    --brand-orange-hover: #ea580c; /* Оранжевий при наведенні */
+    --brand-orange-light: #fff7ed; /* Дуже світлий оранжевий фон для плашок */
+    --brand-dark: #1f2937;         /* Темно-графітовий для тексту та футера */
+    --brand-border: #e5e7eb;
+}
+
+body {
+    color: var(--brand-dark);
+}
+
+/* Фірмові кнопки */
+.btn-brand {
+    background-color: var(--brand-orange);
+    border-color: var(--brand-orange);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: var(--brand-orange-hover);
+    border-color: var(--brand-orange-hover);
+    color: #ffffff;
+}
+
+.btn-outline-brand {
+    border: 1px solid var(--brand-orange);
+    color: var(--brand-orange);
+    background-color: transparent;
+    font-weight: 600;
+}
+
+.btn-outline-brand:hover {
+    background-color: var(--brand-orange);
+    color: #ffffff;
+}
+
+.badge-brand-soft {
+    background-color: var(--brand-orange-light);
+    color: var(--brand-orange-hover);
+    border: 1px solid #fed7aa;
+    font-weight: 600;
+}
+
+/* Пошук у шапці */
+.header-search .woocommerce-product-search {
+    display: flex;
+    gap: 8px;
+}
+
+.header-search .search-field {
+    flex-grow: 1;
+    border: 1px solid var(--brand-border);
+    border-radius: 6px;
+    padding: 8px 14px;
+    outline: none;
+}
+
+.header-search .search-field:focus {
+    border-color: var(--brand-orange);
+}
+
+.header-search button {
+    background-color: var(--brand-orange);
+    border: none;
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.header-search button:hover {
+    background-color: var(--brand-orange-hover);
+}
+
+/* Сітка товарів WooCommerce *//* Сітка товарів WooCommerce */
+.woocommerce ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+.woocommerce ul.products::before,
+.woocommerce ul.products::after {
+    display: none !important;
+    content: none !important;
+}
+
+@media (max-width: 991px) {
+    .woocommerce ul.products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .woocommerce ul.products {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.woocommerce ul.products li.product {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+    background: #ffffff;
+    border: 1px solid var(--brand-border);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+/* Фільтри в сайдбарі каталогу */
+.shop-sidebar ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.shop-sidebar li {
+    margin-bottom: 8px;
+}
+
+.shop-sidebar a {
+    color: var(--brand-dark);
+    text-decoration: none;
+}
+
+.shop-sidebar a:hover {
+    color: var(--brand-orange);
+}
+
+/* Кнопка додавання в кошик на сторінці товару */
+.woocommerce div.product form.cart .button {
+    background-color: var(--brand-orange);
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-weight: 600;
+}
+
+.woocommerce div.product form.cart .button:hover {
+    background-color: var(--brand-orange-hover);
+    color: #ffffff;
+}
+
+/* Ціна на сторінці товару */
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+    color: var(--brand-dark);
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+.site-footer a:hover {
+    color: #ffffff !important;
+}
+/* Хлібні крихти WooCommerce */
+.woocommerce .woocommerce-breadcrumb {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 1.25rem;
+}
+
+.woocommerce .woocommerce-breadcrumb a {
+    color: var(--brand-dark);
+    text-decoration: none;
+}
+
+.woocommerce .woocommerce-breadcrumb a:hover {
+    color: var(--brand-orange);
+}
+
+/* Пагінація в каталозі */
+.woocommerce nav.woocommerce-pagination ul {
+    border: none;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 2rem;
+}
+
+.woocommerce nav.woocommerce-pagination ul li {
+    border: 1px solid var(--brand-border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a,
+.woocommerce nav.woocommerce-pagination ul li span {
+    padding: 8px 14px;
+    color: var(--brand-dark);
+    text-decoration: none;
+}
+
+.woocommerce nav.woocommerce-pagination ul li span.current,
+.woocommerce nav.woocommerce-pagination ul li a:hover {
+    background-color: var(--brand-orange);
+    color: #ffffff;
+}
+
+/* Вкладки опису та характеристик у картці товару */
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active {
+    border-bottom-color: var(--brand-orange);
+}
+
+/* Мобільна адаптація шапки */
+@media (max-width: 575px) {
+    .header-search .woocommerce-product-search {
+        flex-direction: column;
+    }
+
+    .header-search button {
+        width: 100%;
+    }
+}
+/* Панель сортування та кількості результатів у каталозі */
+.woocommerce .woocommerce-result-count {
+    float: left;
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+    padding-top: 6px;
+}
+
+.woocommerce .woocommerce-ordering {
+    float: right;
+    margin-bottom: 1.25rem;
+}
+
+.woocommerce .woocommerce-ordering select {
+    border: 1px solid var(--brand-border);
+    border-radius: 6px;
+    padding: 6px 12px;
+    background-color: #ffffff;
+    color: var(--brand-dark);
+}
+
+.woocommerce ul.products {
+    clear: both;
+}
+
+/* Оформлення заголовків фільтрів у сайдбарі */
+.shop-sidebar .widget h3 {
+    border-bottom: 2px solid var(--brand-orange-light);
+    padding-bottom: 8px;
+    color: var(--brand-dark);
+}
+
+.shop-sidebar .wc-layered-nav-term a {
+    display: inline-block;
+    padding: 2px 0;
+}
+
+.shop-sidebar .wc-layered-nav-term.chosen a {
+    color: var(--brand-orange);
+    font-weight: 700;
+}
+/* Типографіка та загальна читабельність */
+body {
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--brand-dark);
+}
+
+h1, .h1 { font-size: clamp(1.75rem, 3vw, 2.5rem); letter-spacing: -0.02em; }
+h2, .h2 { font-size: clamp(1.35rem, 2.2vw, 1.85rem); letter-spacing: -0.015em; }
+h3, .h3 { font-size: 1.15rem; }
+
+.nav-quick-link {
+    color: var(--brand-dark);
+    transition: color 0.2s ease;
+}
+
+.nav-quick-link:hover {
+    color: var(--brand-orange);
+}
+
+/* Висувна панель фільтрів */
+.filters-drawer {
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.filters-drawer.is-open {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#toggle-filters-btn.is-active {
+    background-color: var(--brand-orange);
+    color: #ffffff;
+}
+
+/* Сітка карток товарів */
+.woocommerce ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+.woocommerce ul.products::before,
+.woocommerce ul.products::after {
+    display: none !important;
+    content: none !important;
+}
+
+@media (max-width: 991px) {
+    .woocommerce ul.products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .woocommerce ul.products {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.woocommerce ul.products li.product {
+    position: relative;
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+    background: #ffffff;
+    border: 1px solid var(--brand-border);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.woocommerce ul.products li.product:hover {
+    transform: translateY(-3px);
+    border-color: #fdba74;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+}
+
+.woocommerce ul.products li.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* Сердечко справа зверху на фото товару */
+.product-fav-btn {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 5;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(229, 231, 235, 0.9);
+    background-color: rgba(255, 255, 255, 0.92);
+    color: var(--brand-dark);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.product-fav-btn:hover {
+    transform: scale(1.06);
+    color: var(--brand-orange);
+    border-color: var(--brand-orange);
+}
+
+.product-fav-btn.is-fav {
+    background-color: #fff7ed;
+    border-color: var(--brand-orange);
+    color: #ea580c;
+}
+
+.product-fav-btn.is-fav .heart-icon {
+    fill: #ea580c;
+}
+
+@keyframes favPop {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.24); }
+    100% { transform: scale(1); }
+}
+
+.product-fav-btn.pop-anim {
+    animation: favPop 0.32s ease;
+}
+
+/* Назва та ціна */
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--brand-dark);
+    margin-bottom: 6px;
+}
+
+.woocommerce ul.products li.product .price {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--brand-dark);
+    margin-top: auto;
+    padding-top: 8px;
+    margin-bottom: 12px;
+}
+
+/* Нижня кнопка з іконкою кошика: біла -> анімація -> чорна */
+.woocommerce ul.products li.product a.product-cart-icon-btn {
+    align-self: flex-end;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background-color: var(--brand-orange);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 6px 14px rgba(249, 115, 22, 0.25);
+    transition: background-color 0.28s ease, color 0.28s ease, transform 0.2s ease, box-shadow 0.28s ease;
+}
+
+.woocommerce ul.products li.product a.product-cart-icon-btn:hover {
+    background-color: var(--brand-orange-hover);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.woocommerce ul.products li.product a.product-cart-icon-btn.is-in-cart {
+    background-color: #111827;
+    color: #111827;
+    box-shadow: 0 6px 14px rgba(17, 24, 39, 0.22);
+}
+
+.woocommerce ul.products li.product a.product-cart-icon-btn.is-in-cart .cart-svg {
+    fill: #111827;
+    stroke: #111827;
+}
+
+@keyframes cartToBlackPulse {
+    0% {
+        transform: scale(1);
+    }
+    35% {
+        transform: scale(1.16) rotate(-6deg);
+    }
+    70% {
+        transform: scale(0.95) rotate(3deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.woocommerce ul.products li.product a.product-cart-icon-btn.cart-anim {
+    animation: cartToBlackPulse 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Активний стан кнопок фільтрів та обраного */
+#toggle-filters-btn.is-active,
+#toggle-fav-filter-btn.is-active {
+    background-color: var(--brand-orange);
+    color: #ffffff;
+    border-color: var(--brand-orange);
+}
+
+#toggle-fav-filter-btn.is-active svg {
+    fill: #ffffff;
+}
+
+/* Прибираємо зайві системні лінки WooCommerce після додавання */
+.woocommerce ul.products li.product a.added_to_cart {
+    display: none !important;
+}
+
+/* Кнопка «Детальніше» в картці */
+.woocommerce ul.products li.product .product-details-btn {
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Кнопка кошика з текстом та іконкою: біла іконка на оранжевому -> чорна іконка після додавання */
+.woocommerce ul.products li.product a.product-cart-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background-color: var(--brand-orange);
+    color: #ffffff;
+    border: 1px solid var(--brand-orange);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(249, 115, 22, 0.22);
+    transition: background-color 0.32s ease, color 0.32s ease, border-color 0.32s ease, transform 0.2s ease, box-shadow 0.32s ease;
+}
+
+.woocommerce ul.products li.product a.product-cart-btn .cart-svg {
+    stroke: #ffffff;
+    fill: none;
+    flex-shrink: 0;
+    transition: stroke 0.32s ease, fill 0.32s ease, transform 0.32s ease;
+}
+
+.woocommerce ul.products li.product a.product-cart-btn:hover {
+    background-color: var(--brand-orange-hover);
+    border-color: var(--brand-orange-hover);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Стан, коли товар додано в кошик: іконка й акцент стають чітко чорними */
+.woocommerce ul.products li.product a.product-cart-btn.is-in-cart {
+    background-color: #ffffff;
+    border-color: #111827;
+    color: #111827;
+    box-shadow: 0 4px 12px rgba(17, 24, 39, 0.14);
+}
+
+.woocommerce ul.products li.product a.product-cart-btn.is-in-cart .cart-svg {
+    stroke: #111827;
+    fill: #111827;
+}
+
+@keyframes cartBlackSwitch {
+    0% {
+        transform: scale(1);
+    }
+    35% {
+        transform: scale(1.1) rotate(-4deg);
+    }
+    70% {
+        transform: scale(0.96) rotate(2deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.woocommerce ul.products li.product a.product-cart-btn.cart-anim {
+    animation: cartBlackSwitch 0.44s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Базовий стан: оранжева кнопка, біла іконка */
+.woocommerce ul.products li.product a.product-cart-btn,
+ul.products li.product a.product-cart-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background-color: var(--brand-orange) !important;
+    color: #ffffff !important;
+    border: 1.5px solid var(--brand-orange) !important;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(249, 115, 22, 0.24);
+    transition: background-color 0.32s ease, color 0.32s ease, border-color 0.32s ease, transform 0.2s ease, box-shadow 0.32s ease;
+}
+
+.woocommerce ul.products li.product a.product-cart-btn .cart-svg,
+ul.products li.product a.product-cart-btn .cart-svg {
+    stroke: #ffffff !important;
+    fill: none !important;
+    flex-shrink: 0;
+    transition: stroke 0.32s ease, fill 0.32s ease, transform 0.32s ease;
+}
+
+/* Стан після додавання в кошик: світлий фон, чорна рамка, чорний текст і чорна іконка */
+.woocommerce ul.products li.product a.product-cart-btn.is-in-cart,
+ul.products li.product a.product-cart-btn.is-in-cart {
+    background-color: #ffffff !important;
+    border-color: #111827 !important;
+    color: #111827 !important;
+    box-shadow: 0 4px 12px rgba(17, 24, 39, 0.14);
+}
+
+.woocommerce ul.products li.product a.product-cart-btn.is-in-cart .cart-svg,
+ul.products li.product a.product-cart-btn.is-in-cart .cart-svg {
+    stroke: #111827 !important;
+    fill: #111827 !important;
+}
+
+@keyframes cartBlackSwitch {
+    0% {
+        transform: scale(1);
+    }
+    35% {
+        transform: scale(1.12) rotate(-4deg);
+    }
+    70% {
+        transform: scale(0.95) rotate(2deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.woocommerce ul.products li.product a.product-cart-btn.cart-anim,
+ul.products li.product a.product-cart-btn.cart-anim {
+    animation: cartBlackSwitch 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Випадаюче меню каталогу під логотипом */
+.catalog-dropdown-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 270px;
+    z-index: 1050;
+    opacity: 0;
+    transform: translateY(-6px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.catalog-dropdown-panel.is-open {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#catalog-menu-toggle .catalog-chevron {
+    transition: transform 0.2s ease;
+}
+
+#catalog-menu-toggle.is-open .catalog-chevron {
+    transform: rotate(180deg);
+}
+
+.catalog-cat-link {
+    color: var(--brand-dark);
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.catalog-cat-link:hover {
+    background-color: var(--brand-orange-light);
+    color: var(--brand-orange-hover);
+}
+/* Сторінка одного товару */
+.woocommerce div.product .product_title {
+    font-size: clamp(1.45rem, 2.5vw, 2rem);
+    font-weight: 800;
+    color: var(--brand-dark);
+    margin-bottom: 10px;
+}
+
+.woocommerce div.product div.images img {
+    border-radius: 14px;
+    border: 1px solid var(--brand-border);
+}
+
+.woocommerce div.product form.cart {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.woocommerce div.product form.cart .quantity input.qty {
+    width: 72px;
+    height: 44px;
+    border: 1px solid var(--brand-border);
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.woocommerce div.product form.cart .single_add_to_cart_button {
+    height: 44px;
+    padding: 0 22px;
+    border-radius: 10px;
+    background-color: var(--brand-orange) !important;
+    color: #ffffff !important;
+    border: 1.5px solid var(--brand-orange) !important;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.woocommerce div.product form.cart .single_add_to_cart_button:hover {
+    background-color: var(--brand-orange-hover) !important;
+    border-color: var(--brand-orange-hover) !important;
+}
+
+.woocommerce div.product form.cart .single_add_to_cart_button.is-in-cart {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    border-color: #111827 !important;
+}
+
+.single-fav-btn {
+    position: static !important;
+    width: auto !important;
+    height: 44px;
+    border-radius: 10px !important;
+    padding: 0 14px !important;
+}
+
+/* Таблиця характеристик (Розмір, Поверхня, Бренд) */
+.woocommerce div.product .woocommerce-product-attributes {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.woocommerce div.product .woocommerce-product-attributes th,
+.woocommerce div.product .woocommerce-product-attributes td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--brand-border);
+    text-align: left;
+}
+
+.woocommerce div.product .woocommerce-product-attributes th {
+    color: #6b7280;
+    font-weight: 600;
+    width: 35%;
+}
+/* Двоколонкова розкладка сторінки одного товару */
+@media (min-width: 992px) {
+    .woocommerce div.product {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: flex-start !important;
+        column-gap: 36px !important;
+        row-gap: 28px !important;
+    }
+
+    .woocommerce div.product div.images {
+        flex: 0 0 42% !important;
+        max-width: 42% !important;
+        width: 42% !important;
+        float: none !important;
+        margin: 0 !important;
+    }
+
+    .woocommerce div.product div.summary {
+        flex: 1 1 0% !important;
+        min-width: 0 !important;
+        width: auto !important;
+        float: none !important;
+        margin: 0 !important;
+    }
+
+    .woocommerce div.product .woocommerce-tabs,
+    .woocommerce div.product .related.products,
+    .woocommerce div.product .upsells.products {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        clear: both !important;
+    }
+}
+
+/* Позиціонування лупи поверх фото та охайний вигляд галереї */
+.woocommerce div.product div.images {
+    position: relative;
+}
+
+.woocommerce div.product div.images img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px;
+}
+
+.woocommerce div.product div.images .woocommerce-product-gallery__trigger {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--brand-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--brand-dark);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Компактний вигляд вкладок під карткою */
+.woocommerce div.product .woocommerce-tabs ul.tabs {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid transparent;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li a {
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active a {
+    color: var(--brand-orange);
+}
+/* Єдині відступи та контейнери для всіх сторінок */
+main.container,
+.site-main .container {
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+/* Звичайні текстові/службові сторінки (Доставка, Контакти тощо) */
+.page:not(.home):not(.woocommerce-cart):not(.woocommerce-checkout) .entry-content,
+.page:not(.home):not(.woocommerce-cart):not(.woocommerce-checkout) main .container > article {
+    background: #ffffff;
+    border: 1px solid var(--brand-border);
+    border-radius: 14px;
+    padding: clamp(18px, 3vw, 36px);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+/* Кошик та оформлення замовлення */
+.woocommerce-cart main .container,
+.woocommerce-checkout main .container {
+    max-width: 1200px;
+}
+
+.woocommerce-cart .woocommerce,
+.woocommerce-checkout .woocommerce {
+    background: #ffffff;
+    border: 1px solid var(--brand-border);
+    border-radius: 14px;
+    padding: clamp(16px, 3vw, 32px);
+}
+/* Головна сторінка: сітка товарів і банери */
+.home ul.products,
+.home .woocommerce ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+}
+
+@media (max-width: 991px) {
+    .home ul.products,
+    .home .woocommerce ul.products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 16px !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .home ul.products,
+    .home .woocommerce ul.products {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+    }
+}
+/* Захист від горизонтального скролу на всіх пристроях */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+svg,
+iframe {
+    max-width: 100%;
+}
+
+/* Планшети (до 991px) */
+@media (max-width: 991px) {
+    .sub-header .container {
+        gap: 10px !important;
+    }
+
+    .catalog-dropdown-panel {
+        min-width: 240px;
+    }
+}
+
+/* Смартфони (до 767px) */
+@media (max-width: 767px) {
+    body {
+        font-size: 15px;
+    }
+
+    main.container,
+    .site-main .container {
+        padding-top: 16px;
+        padding-bottom: 28px;
+    }
+
+    .woocommerce ul.products li.product img {
+        height: 190px;
+    }
+
+    .product-fav-btn {
+        width: 36px;
+        height: 36px;
+        top: 20px;
+        right: 20px;
+    }
+
+    .product-card-actions {
+        flex-wrap: wrap;
+    }
+
+    .woocommerce ul.products li.product .product-details-btn,
+    .woocommerce ul.products li.product a.product-cart-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 9px 10px;
+        font-size: 0.85rem;
+    }
+
+    /* На сторінці товару кнопки стають зручними для натискання пальцем */
+    .woocommerce div.product form.cart .single_add_to_cart_button,
+    .single-fav-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+    }
+
+    /* Сортування та лічильник у каталозі на телефоні */
+    .woocommerce .woocommerce-result-count,
+    .woocommerce .woocommerce-ordering {
+        float: none !important;
+        width: 100%;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+
+    .woocommerce .woocommerce-ordering select {
+        width: 100%;
+    }
+}
+
+/* Малі екрани (до 420px) */
+@media (max-width: 420px) {
+    .product-card-actions {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .woocommerce ul.products li.product .product-details-btn,
+    .woocommerce ul.products li.product a.product-cart-btn {
+        width: 100%;
+    }
+}
+/* Нижня панель пошуку під навігацією */
+.header-search .woocommerce-product-search,
+.header-search .search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+}
+
+.header-search input[type="search"],
+.header-search .search-field {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--brand-border);
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: var(--brand-dark);
+    font-size: 0.92rem;
+}
+
+.header-search input[type="search"]:focus,
+.header-search .search-field:focus {
+    outline: none;
+    border-color: var(--brand-orange);
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.14);
+}
+
+.header-search button[type="submit"],
+.header-search .search-submit {
+    height: 40px;
+    padding: 0 18px;
+    border: 1px solid var(--brand-orange);
+    border-radius: 10px;
+    background-color: var(--brand-orange);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.header-search button[type="submit"]:hover,
+.header-search .search-submit:hover {
+    background-color: var(--brand-orange-hover);
+    border-color: var(--brand-orange-hover);
+}
+
+@media (max-width: 575px) {
+    .header-search .woocommerce-product-search,
+    .header-search .search-form {
+        flex-direction: row;
+    }
+
+    .header-search button[type="submit"],
+    .header-search .search-submit {
+        width: auto;
+        padding: 0 14px;
+    }
+}
+/* Вирівнювання другого рядка шапки: Каталог + Пошук */
+.search-sub-bar #catalog-menu-toggle {
+    height: 42px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.header-search input[type="search"],
+.header-search .search-field {
+    height: 42px;
+}
+
+.header-search button[type="submit"],
+.header-search .search-submit {
+    height: 42px;
+}
+
+@media (max-width: 767px) {
+    .top-nav-bar .header-main-nav {
+        gap: 10px 14px !important;
+    }
+}
+/* Великий візуальний каталог */
+.catalog-mega-panel {
+    position: fixed;
+    left: 50%;
+    top: auto;
+    transform: translate(-50%, -8px);
+    width: min(1140px, calc(100vw - 24px));
+    max-height: min(80vh, 720px);
+    overflow-y: auto;
+    z-index: 1060;
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.catalog-mega-panel.is-open {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.catalog-mega-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+@media (max-width: 1199px) {
+    .catalog-mega-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .catalog-mega-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .catalog-mega-panel {
+        width: calc(100vw - 16px);
+        max-height: 78vh;
+    }
+}
+
+@media (max-width: 420px) {
+    .catalog-mega-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.catalog-visual-card {
+    background-color: #ffffff;
+    border-color: var(--brand-border) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.catalog-visual-card:hover {
+    transform: translateY(-3px);
+    border-color: #fdba74 !important;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+}
+
+.catalog-visual-img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.catalog-visual-placeholder {
+    width: 100%;
+    height: 120px;
+    border-radius: 10px;
+    background-color: var(--brand-orange-light);
+    color: var(--brand-orange);
+}
+
+.catalog-visual-title {
+    color: var(--brand-dark);
+    font-size: 0.98rem;
+    line-height: 1.3;
+}
+
+.catalog-visual-title:hover {
+    color: var(--brand-orange);
+}
+
+.catalog-subcat-link {
+    color: #4b5563;
+}
+
+.catalog-subcat-link:hover {
+    color: var(--brand-orange);
+}
+/* Бургер-шторка для малих екранів */
+body.drawer-open {
+    overflow: hidden;
+}
+
+.mobile-drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(17, 24, 39, 0.48);
+    z-index: 1080;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.mobile-drawer-backdrop.is-open {
+    opacity: 1;
+}
+
+.mobile-nav-drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(320px, 86vw);
+    background-color: #ffffff;
+    z-index: 1090;
+    transform: translateX(-100%);
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 8px 0 28px rgba(15, 23, 42, 0.16);
+}
+
+.mobile-nav-drawer.is-open {
+    transform: translateX(0);
+}
+
+.mobile-drawer-link {
+    color: var(--brand-dark);
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.mobile-drawer-link:hover {
+    background-color: var(--brand-orange-light);
+    color: var(--brand-orange-hover);
+}
+/* Прибираємо стандартний синій колір і підкреслення посилань по всьому сайту */
+a:not(.btn):not(.product-cart-btn):not(.product-fav-btn),
+.woocommerce a:not(.btn):not(.product-cart-btn):not(.button),
+.woocommerce-page a:not(.btn):not(.product-cart-btn):not(.button),
+.widget a,
+.entry-content a,
+.woocommerce-product-details__short-description a,
+.woocommerce-Tabs-panel a {
+    color: var(--brand-dark);
+    text-decoration: none !important;
+}
+
+a:not(.btn):not(.product-cart-btn):not(.product-fav-btn):hover,
+.woocommerce a:not(.btn):not(.product-cart-btn):not(.button):hover,
+.woocommerce-page a:not(.btn):not(.product-cart-btn):not(.button):hover,
+.widget a:hover,
+.entry-content a:hover,
+.woocommerce-product-details__short-description a:hover,
+.woocommerce-Tabs-panel a:hover {
+    color: var(--brand-orange);
+    text-decoration: none !important;
+}
+
+/* Прибираємо підкреслення з назв товарів, хлібних крихт, пагінації та підвалу */
+.woocommerce ul.products li.product a,
+.woocommerce-breadcrumb a,
+.woocommerce-pagination a,
+.woocommerce-pagination span,
+footer a,
+header a:not(.btn) {
+    text-decoration: none !important;
+}
+/* Охайні посилання у віджетах категорій та фільтрів */
+.shop-sidebar .widget ul li a,
+.filters-drawer .widget ul li a {
+    color: var(--brand-dark);
+    text-decoration: none !important;
+    transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.shop-sidebar .widget ul li a:hover,
+.filters-drawer .widget ul li a:hover {
+    color: var(--brand-orange);
+}
+
+.shop-sidebar .wc-layered-nav-term.chosen > a,
+.filters-drawer .wc-layered-nav-term.chosen > a {
+    color: var(--brand-orange) !important;
+    font-weight: 700;
+}
